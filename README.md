@@ -45,23 +45,5 @@ Decision Tree Classifier performed best and was selected for deployment.
 ```python
 pickle.dump(pipe1_dtc, open('pipe1_dtc.pkl', 'wb'))
 
-## Files
-heart.csv
-pipe1_dtc.pkl
-heart_disease_prediction.py
-Heart_disease_predictor(1).ipynb
-requirements.txt
 
-## Run the Streamlit App
-streamlit run app.py
 
-## Install Dependencies
-pip install -r requirements.txt
-
-## Requirements
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-streamlit
